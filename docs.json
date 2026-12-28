@@ -225,15 +225,10 @@
               {
                 "group": "General",
                 "pages": [
-                  "chatbot/message-webhook",
-                  "chatbot/event-webhook",
                   "chatbot/leclerk-architecture",
                   "chatbot/order-draft",
                   "chatbot/message-processing",
-                  "chatbot/check-address",
-                  "chatbot/update-order-draft",
                   "chatbot/multi-location-management",
-                  "chatbot/all-tools-reference",
                   "chatbot/commands"
                 ]
               }
